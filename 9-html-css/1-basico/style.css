@@ -9,6 +9,8 @@ body {
     font-family: 'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans', Arial, sans-serif;
     font-size: 25px;
     color: black;
+    background-image: url(https://img.magnific.com/vetores-gratis/estilo-de-papel-linhas-dinamicas-fundo_23-2149008629.jpg?semt=ais_hybrid&w=740&q=80);
+    background-size: cover;
 }
 
 h1 {
@@ -16,4 +18,32 @@ h1 {
     font-size: 50px;
     text-align: center;
     margin-bottom: 10px;
+}
+
+p {
+    margin: 10px;
+    color: red
+}
+
+.paragrafo-1 {
+    color: blue;
+}
+
+.paragrafo-2 {
+    color: green;
+}
+
+a {
+    display: block;
+    color: red;
+    text-decoration: none;
+    margin: 5px;
+    text-align: center;
+    color: blue
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+
 }
