@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre - Projeto Senai</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="{{ url_for('home') }}">Início</a>
+    <a href="{{ url_for('sobre') }}" class="ativo">Sobre</a>
+    <a href="{{ url_for('servico') }}">Serviços</a>
+  </nav>
+
+  <main class="conteudo">
+    <h1>Sobre o Projeto</h1>
+    <p class="paragrafo-1">Olá, mundo! Esta é a página sobre o site do Flávio.</p>
+
+    <div class="centralizar-botao">
+      <a href="{{ url_for('home') }}" class="botao">Voltar ao Início</a>
+      <a href="{{ url_for('servico') }}" class="botao">Ver Serviços</a>
+    </div>
+  </main>
+
+</body>
+</html>

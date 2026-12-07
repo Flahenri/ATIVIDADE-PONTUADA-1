@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços - Projeto Senai</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="{{ url_for('home') }}">Início</a>
+    <a href="{{ url_for('sobre') }}">Sobre</a>
+    <a href="{{ url_for('servico') }}" class="ativo">Serviços</a>
+  </nav>
+
+  <main class="conteudo">
+    <h1>Nossos Serviços</h1>
+    <p class="paragrafo-1">Confira os serviços oferecidos no projeto.</p>
+
+    <div class="centralizar-botao">
+      <a href="{{ url_for('home') }}" class="botao">Voltar ao Início</a>
+      <a href="{{ url_for('sobre') }}" class="botao">Ir para Sobre</a>
+    </div>
+  </main>
+
+</body>
+</html>
