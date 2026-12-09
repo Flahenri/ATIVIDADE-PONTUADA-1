@@ -1,0 +1,85 @@
+/* RESET DO NAVEGADOR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #f8fafc; /* Fundo cinza-azulado bem suave */
+    color: #334155;            /* Cor de texto elegante e legível */
+    padding-top: 80px;         /* Espaço para o menu fixo não cobrir o conteúdo */
+    padding-bottom: 70px;      /* Espaço para o rodapé fixo */
+    line-height: 1.6;
+}
+
+/* MENU DE NAVEGAÇÃO */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #1e3a8a; /* Azul marinho moderno */
+    padding: 16px 0;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    margin: 0 20px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #fb923c; /* Destaque laranja ao passar o mouse */
+}
+
+/* TÍTULOS */
+h1 {
+    text-align: center;
+    font-size: 38px;
+    color: #1e3a8a;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+/* LOGO / IMAGEM */
+img {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    margin: 30px auto;
+    border-radius: 16px;       /* Cantos arredondados */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); /* Sombra suave */
+    background-color: #ffffff;
+    padding: 10px;
+}
+
+/* PARÁGRAFOS */
+p {
+    text-align: center;
+    font-size: 17px;
+    color: #475569;
+    max-width: 650px;          /* Evita que o texto fique esticado demais na tela */
+    margin: 12px auto;
+    padding: 0 20px;
+}
+
+/* RODAPÉ */
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #1e293b;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 14px 0;
+    font-size: 14px;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós — Pet Shop</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGAÇÃO -->
+    <nav>
+        <a href="/">Início</a>
+        <a href="/produtos">Produtos</a>
+        <a href="/contato">Contato</a>
+        <a href="/sobre">Sobre</a>
+    </nav>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="conteudo">
+        <section class="boas-vindas">
+            <h1>Sobre o Nosso Pet Shop</h1>
+            <p class="subtitulo">Amor, respeito e dedicação aos animais desde o primeiro dia.</p>
+            <p>Nascemos com a missão de oferecer produtos de qualidade, atendimento acolhedor e serviços especializados para garantir a saúde e a felicidade do seu melhor amigo.</p>
+        </section>
+
+        <!-- INFORMAÇÕES RÁPIDAS -->
+        <section class="cards">
+            <div class="card">
+                <h3>🎯 Nossa Missão</h3>
+                <p>Proporcionar bem-estar e alegria para os pets e tranquilidade para seus tutores.</p>
+            </div>
+            <div class="card">
+                <h3>💙 Nossos Valores</h3>
+                <p>Carinho, transparência, higiene rigorosa e respeito por cada animal.</p>
+            </div>
+            <div class="card">
+                <h3>🏆 Nossa Equipe</h3>
+                <p>Profissionais apaixonados por animais e treinados para cuidar com segurança.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>&copy; {{ data_atual }} Pet Shop. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
